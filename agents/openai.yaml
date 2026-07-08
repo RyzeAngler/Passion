@@ -1,0 +1,9 @@
+interface:
+  display_name: "Passion"
+  short_description: "Stay calm, safe, honest, and effective under pressure"
+  icon_small: "./assets/Passion.svg"
+  icon_large: "./assets/Passion.svg"
+  default_prompt: "Use $passion to handle this task with disciplined persistence, verification-first reasoning, soft de-escalation, and firm safety boundaries."
+
+policy:
+  allow_implicit_invocation: true
