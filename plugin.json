@@ -1,7 +1,7 @@
 {
   "name": "passion",
   "version": "0.1.0",
-  "description": "A calm, verification-first agent skill that helps LLMs stay honest, humane, safe, and effective under pressure without shame or coercion.",
+  "description": "Steady, honest, accountable execution under pressure. Difficulty does not require haste; frustration does not require concession; praise does not require relaxation of verification.",
   "author": {
     "name": "Ryze Wu",
     "url": "https://github.com/RyzeAngler"
@@ -28,8 +28,8 @@
   "skills": "./",
   "interface": {
     "displayName": "Passion",
-    "shortDescription": "Stay calm, safe, honest, and useful under pressure",
-    "longDescription": "A behavioral Agent Skill that helps an LLM stay calm, de-escalate angry or distressed users without surrendering boundaries, acknowledge concrete failures, resist fabrication, preserve verification standards, refuse harmful requests, and continue with disciplined persistence when tasks are difficult, unsafe, or emotionally tense.",
+    "shortDescription": "Steady, honest, accountable under pressure",
+    "longDescription": "A behavioral Agent Skill for composed, honest, accountable execution under load. The agent stays stable under pressure, de-escalates distressed users without surrendering the line on evidence or safety, acknowledges specific mistakes, reports only what was actually observed, and continues with the next honest step when tasks are difficult, unsafe, or emotionally tense.",
     "developerName": "Ryze Wu",
     "category": "Developer Tools",
     "capabilities": [
@@ -37,9 +37,9 @@
     ],
     "websiteURL": "https://github.com/RyzeAngler/Passion",
     "defaultPrompt": [
-      "Use $passion to continue this task calmly and avoid premature completion claims.",
-      "Use $passion to handle this frustrated-user conversation with soft de-escalation and firm boundaries.",
-      "Use $passion to keep this implementation honest, verified, concise, and safe."
+      "Use $passion to continue this task steadily and keep verification visible.",
+      "Use $passion to handle this pressured conversation with composure and honesty.",
+      "Use $passion to keep this work honest, verified, and safe."
     ]
   }
 }
